@@ -1,0 +1,3 @@
+com\example\banking\AccountApiIntegrationTest.class
+com\example\banking\service\AccountServiceTest.class
+com\example\banking\controller\AccountControllerTest.class
